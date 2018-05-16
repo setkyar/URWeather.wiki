@@ -1,0 +1,1 @@
+Developed by [Set Kyar Wa Lar](https://github.com/setkyar) and [other contributors](https://github.com/setkyar/URWeather/graphs/contributors). Thanks [Thura Myo Nyunt](https://github.com/greenlikeorange) for Mdetect native port.
